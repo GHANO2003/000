@@ -1,0 +1,6 @@
+{
+  "name": "نظام حضور الموظفين",
+  "description": "نظام احترافي وسهل الاستخدام لتسجيل حضور وانصراف الموظفين وإدارة السجلات والتقارير محليًا بدون إنترنت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
